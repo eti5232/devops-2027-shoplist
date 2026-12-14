@@ -1,4 +1,4 @@
-![ShopList CI](https://github.com/eti5232/devops-2027-shoplist/actions/workflows/ci.yml/badge.svg)
+[![ShopList CI](https://github.com/eti5232/devops-2027-shoplist/actions/workflows/ci.yml/badge.svg)](https://github.com/eti5232/devops-2027-shoplist/actions/workflows/ci.yml)
 # ShopList: קורס DevOps 2027
 
 ברוכות הבאות! בריפו הזה נמצאים כל הקוד וכל החומר של הקורס.
